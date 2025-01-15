@@ -1,2 +1,2 @@
 # Welcome to the TheRiseOfZombies wiki!
-**This is the TheRiseOfZombies wiki, where you can discuss mods and report bugs.**
+**This is TheRiseOfZombies Wiki, which is mainly a tutorial and explanation of how to play addon.**
